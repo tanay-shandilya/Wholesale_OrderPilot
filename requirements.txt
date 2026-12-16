@@ -1,0 +1,23 @@
+# Core Agentic Orchestration & OpenAI
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-openai
+pydantic
+python-dotenv
+langchain_chroma
+
+# Hybrid Retrieval (Dense + Sparse + Re-ranking)
+chromadb
+rank_bm25
+sentence-transformers
+
+# API & WhatsApp-Style Interactive UI
+fastapi
+uvicorn
+streamlit
+
+# Evaluation & Observability
+ragas
+datasets

@@ -1,0 +1,355 @@
+[
+  {
+    "sku_id": "KRT-201",
+    "title": "Mulmul Cotton Straight Kurti with Dupatta",
+    "category": "Women Ethnic",
+    "fabric": "100% Mulmul Cotton",
+    "color": "Powder Blue",
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "base_price": 290,
+    "slab_price_200_plus": 265,
+    "moq": 60,
+    "pack_size": 12,
+    "stock_qty": 900,
+    "season_tags": [
+      "summer",
+      "daily-wear",
+      "monsoon"
+    ],
+    "description": "Airy, soft and near-sheer weave that stays cool in hot and humid weather. Lightweight straight kurti with a plain mulmul dupatta. Entry-price line for volume retailers in Tier-2 and Tier-3 markets."
+  },
+  {
+    "sku_id": "KRT-202",
+    "title": "Block Print Cambric Straight Kurti with Pant",
+    "category": "Women Ethnic",
+    "fabric": "100% Cambric Cotton",
+    "color": "Rose Pink",
+    "sizes_available": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "base_price": 460,
+    "slab_price_200_plus": 415,
+    "moq": 50,
+    "pack_size": 10,
+    "stock_qty": 750,
+    "season_tags": [
+      "festive",
+      "diwali",
+      "navratri"
+    ],
+    "description": "Crisp, tightly woven cambric with a hand-block floral print. Holds its shape after repeated washes. Mid-range festive set with matching pant, popular for steady repeat orders."
+  },
+  {
+    "sku_id": "KRT-203",
+    "title": "Handloom Khadi Kurti with Mirror Work Yoke",
+    "category": "Women Ethnic",
+    "fabric": "Hand-spun Khadi Cotton",
+    "color": "Natural Beige",
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "base_price": 780,
+    "slab_price_200_plus": 720,
+    "moq": 30,
+    "pack_size": 6,
+    "stock_qty": 320,
+    "season_tags": [
+      "winter",
+      "wedding-guest",
+      "independence-day"
+    ],
+    "description": "Textured khadi woven on handlooms with a visible slub and an earthy feel. Mirror-work yoke and wooden buttons. Premium line aimed at boutiques and ethnic-wear chains."
+  },
+  {
+    "sku_id": "KRT-204",
+    "title": "Organic Supima Hand Block Print Kurti Set",
+    "category": "Women Ethnic",
+    "fabric": "100% Supima Cotton (organic, long-staple)",
+    "color": "Indigo Blue",
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "base_price": 1350,
+    "slab_price_200_plus": 1250,
+    "moq": 24,
+    "pack_size": 4,
+    "stock_qty": 400,
+    "season_tags": [
+      "festive",
+      "premium",
+      "export-quality"
+    ],
+    "description": "Extra-long-staple fibre with a silky hand feel and deep dye retention. Natural-dye Bagru block print with matching pant. Luxury tier for premium multi-brand stores. Ships in recyclable packaging."
+  },
+  {
+    "sku_id": "DUP-301",
+    "title": "Banarasi Silk Zari Border Dupatta",
+    "category": "Women Accessories",
+    "fabric": "Banarasi Art Silk",
+    "color": "Maroon Gold",
+    "sizes_available": [
+      "Free Size"
+    ],
+    "base_price": 1250,
+    "slab_price_200_plus": 1150,
+    "moq": 24,
+    "pack_size": 6,
+    "stock_qty": 0,
+    "season_tags": [
+      "wedding",
+      "diwali",
+      "festive"
+    ],
+    "description": "Heavy zari border on a woven silk-look body. Currently sold out; next production batch expected in about three weeks. Frequently requested for bridal gifting packs."
+  },
+  {
+    "sku_id": "JKT-302",
+    "title": "Women Washed Denim Jacket with Frayed Hem",
+    "category": "Women Western",
+    "fabric": "98% Cotton 2% Elastane Denim",
+    "color": "Light Wash Blue",
+    "sizes_available": [
+      "S",
+      "M",
+      "L"
+    ],
+    "base_price": 890,
+    "slab_price_200_plus": 820,
+    "moq": 24,
+    "pack_size": 12,
+    "stock_qty": 14,
+    "season_tags": [
+      "winter",
+      "college-wear",
+      "layering"
+    ],
+    "description": "Cropped stonewashed denim jacket with metal buttons and a frayed hem. Remaining stock is below the minimum order quantity, so full-pack orders cannot be fulfilled until restock."
+  },
+  {
+    "sku_id": "TRK-401",
+    "title": "Men Polyester Track Pants with Zip Pockets",
+    "category": "Men Activewear",
+    "fabric": "100% Polyester Dobby (cotton-feel finish)",
+    "color": "Charcoal Grey",
+    "sizes_available": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "base_price": 215,
+    "slab_price_200_plus": 190,
+    "moq": 600,
+    "pack_size": 24,
+    "stock_qty": 4800,
+    "season_tags": [
+      "all-season",
+      "gym",
+      "bulk-order"
+    ],
+    "description": "Quick-dry polyester track pants with a soft cotton-feel finish and elastic drawstring waist. Sold only in full cartons of 24 with a high minimum order, suited to distributors and sports retailers."
+  },
+  {
+    "sku_id": "POL-402",
+    "title": "School Uniform Interlock Polo T-Shirt",
+    "category": "Uniforms and Workwear",
+    "fabric": "Polyester Interlock Knit",
+    "color": "Navy Blue with White Collar",
+    "sizes_available": [
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "base_price": 150,
+    "slab_price_200_plus": 132,
+    "moq": 1000,
+    "pack_size": 50,
+    "stock_qty": 12000,
+    "season_tags": [
+      "back-to-school",
+      "institutional",
+      "bulk-order"
+    ],
+    "description": "Durable colour-fast polo with a two-tone collar and school-logo embroidery option. Institutional and tender supply with a 1000-piece minimum, packed in bundles of 50 per size ratio."
+  },
+  {
+    "sku_id": "SHR-501",
+    "title": "Men Pure Linen Half Sleeve Casual Shirt",
+    "category": "Men Western",
+    "fabric": "100% Linen",
+    "color": "Olive Green",
+    "sizes_available": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "base_price": 640,
+    "slab_price_200_plus": 580,
+    "moq": 40,
+    "pack_size": 10,
+    "stock_qty": 520,
+    "season_tags": [
+      "summer",
+      "resort",
+      "wedding-guest"
+    ],
+    "description": "Relaxed-fit linen shirt with natural creasing and a breathable texture. Mandarin collar and single chest pocket. Strong in beach, resort and destination wedding markets."
+  },
+  {
+    "sku_id": "SAR-502",
+    "title": "Georgette Printed Saree with Blouse Piece",
+    "category": "Women Ethnic",
+    "fabric": "Faux Georgette",
+    "color": "Teal Green",
+    "sizes_available": [
+      "Free Size"
+    ],
+    "base_price": 540,
+    "slab_price_200_plus": 495,
+    "moq": 30,
+    "pack_size": 6,
+    "stock_qty": 450,
+    "season_tags": [
+      "diwali",
+      "wedding",
+      "festive"
+    ],
+    "description": "Lightweight flowing georgette saree with a digital floral print and a contrast satin border. Includes unstitched blouse piece. Fast-moving item for festive and wedding-season counters."
+  },
+  {
+    "sku_id": "JNS-503",
+    "title": "Men Slim Fit Stretch Denim Jeans",
+    "category": "Men Western",
+    "fabric": "98% Cotton 2% Elastane Denim",
+    "color": "Dark Indigo",
+    "sizes_available": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "base_price": 720,
+    "slab_price_200_plus": 660,
+    "moq": 60,
+    "pack_size": 12,
+    "stock_qty": 1100,
+    "season_tags": [
+      "all-season",
+      "college-wear"
+    ],
+    "description": "Mid-rise slim-fit jeans with comfort stretch and five-pocket styling. Size-ratio pack of 12 recommended for assorted waist sizes. Evergreen replenishment item."
+  },
+  {
+    "sku_id": "FRK-504",
+    "title": "Girls Net Party Frock with Bow Detail",
+    "category": "Kids Wear",
+    "fabric": "Net with Satin Lining",
+    "color": "Peach",
+    "sizes_available": [
+      "2-3Y",
+      "4-5Y",
+      "6-7Y",
+      "8-9Y"
+    ],
+    "base_price": 395,
+    "slab_price_200_plus": 360,
+    "moq": 48,
+    "pack_size": 12,
+    "stock_qty": 360,
+    "season_tags": [
+      "christmas",
+      "diwali",
+      "birthday-season"
+    ],
+    "description": "Layered flared frock with a satin waist bow and a soft inner lining to prevent itching. Gift-season favourite for kids boutiques and small-town departmental stores."
+  },
+  {
+    "sku_id": "SHW-505",
+    "title": "Wool Blend Jacquard Shawl with Tassels",
+    "category": "Women Accessories",
+    "fabric": "70% Acrylic 30% Wool Blend",
+    "color": "Charcoal and Red",
+    "sizes_available": [
+      "Free Size"
+    ],
+    "base_price": 850,
+    "slab_price_200_plus": 780,
+    "moq": 36,
+    "pack_size": 6,
+    "stock_qty": 270,
+    "season_tags": [
+      "winter",
+      "gifting",
+      "wedding-guest"
+    ],
+    "description": "Warm woven shawl with a paisley jacquard pattern and hand-knotted tassels. Demand peaks from October to January in northern markets."
+  },
+  {
+    "sku_id": "LEH-506",
+    "title": "Art Silk Embroidered Lehenga Choli Set",
+    "category": "Women Ethnic",
+    "fabric": "Art Silk with Net Dupatta",
+    "color": "Wine Red",
+    "sizes_available": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "base_price": 2450,
+    "slab_price_200_plus": 2250,
+    "moq": 20,
+    "pack_size": 4,
+    "stock_qty": 140,
+    "season_tags": [
+      "wedding",
+      "festive",
+      "bridesmaid"
+    ],
+    "description": "Semi-stitched flared lehenga with thread and sequin embroidery, a ready blouse and a net dupatta. High-ticket wedding-season range with a smaller minimum order."
+  },
+  {
+    "sku_id": "LGG-507",
+    "title": "Churidar Leggings Cotton Lycra Assorted Colours",
+    "category": "Women Basics",
+    "fabric": "95% Cotton 5% Lycra",
+    "color": "Assorted",
+    "sizes_available": [
+      "Free Size",
+      "XL",
+      "XXL"
+    ],
+    "base_price": 135,
+    "slab_price_200_plus": 118,
+    "moq": 120,
+    "pack_size": 24,
+    "stock_qty": 3600,
+    "season_tags": [
+      "all-season",
+      "daily-wear",
+      "bulk-order"
+    ],
+    "description": "Four-way stretch ankle-length leggings in a mixed colour carton. Core staple that retailers reorder every month."
+  }
+]
