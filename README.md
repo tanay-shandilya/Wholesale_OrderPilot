@@ -1,4 +1,4 @@
-# 🧵 Wholesale OrderPilot — Agentic B2B Ordering Assistant
+# 🧵Agentic B2B Ordering Assistant
 
 An evaluation-driven, production-oriented **B2B Wholesale Ordering AI Agent** for ethnic wear built with **LangGraph**, **Hybrid RAG (ChromaDB + BM25 via Reciprocal Rank Fusion)**, and **deterministic pricing & inventory tools**.
 
